@@ -1,0 +1,141 @@
+.products__section {
+  margin: 0 auto;
+  
+}
+
+
+.section__heading {
+    font-weight: 500;
+    font-size: 48px;
+    margin-bottom: 60px;
+    text-align: center;
+    color: #2e363e;
+}
+
+
+.products__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+     max-width: 1200px; 
+    justify-content: center; 
+}
+
+@media (max-width: 1024px) {
+    .products__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .products__grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+.product__card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 380px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.product__card:hover {
+    transform: translateY(-5px);
+}
+
+.product__image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product__details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 50px 44px;
+}
+
+.product__name {
+    font-size: 24px;
+    font-weight: 600;
+    color: #2e363e;
+    width: 247px;
+}
+
+.product__description {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #5a5a5a;
+    width: 247px;
+    margin-bottom: 12px;
+}
+
+.product__footer {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.product__price {
+    font-size: 24px;
+    font-weight: 500;
+    color: #434b53;
+}
+
+.product__button {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #FED84C;
+    color: #2e363e;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 163px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.product__button:hover {
+    background-color: #2e363e;
+    color: white;
+}
+
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: none;
+  background: #fed84c;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+ 
+}
+
+.value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.total {
+  margin-left: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #2e363e;
+}
